@@ -41,6 +41,54 @@
 
 -3NF
 
+#Day11
+
+-3NF
+
+#Day12
+
+-JOINS
+
+1)inner join 
+2)left join 
+3)right join 
+
+#Day13
+
+-right join 
+
+#Day14
+
+-joint three table
+
+#Day15
+
+-joint three table
+
+#Day16
+
+-self join
+-cartesion join
+
+#Day17
+
+-UPDATE QUERY
+
+#Day18
+
+-DELETE
+
+#Day19
+
+-GROUPBY
+
+#Day20
+
+-group by with where condition
+-group by with having
+
+
+
 ##Tool Used
 
 -MySQL Workbench
